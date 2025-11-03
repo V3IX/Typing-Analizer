@@ -55,6 +55,8 @@ class SettingsStrip(tk.Frame):
         )
         settings_btn.pack(side="left")
 
+        self.update_words(self.words_to_type.get(), 50)
+
 
     # ---------------- Update word count ----------------
     def update_words(self, value, button_value):

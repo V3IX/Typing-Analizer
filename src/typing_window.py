@@ -17,6 +17,8 @@ class TypingWindow(tk.Frame):
         super().__init__(master, **kwargs)
         self.configure(bg="#2e2e2e")
         self.finish_info = FinishInfo(master=self)
+        self.wpm_chart_mode = "always"
+        self.finish_info_mode = "always"
         self.table_info = None
 
         self.click_sound = click_sound
@@ -35,6 +37,7 @@ class TypingWindow(tk.Frame):
         self.key_times = []
         self.last_key_time = None
         self.correct_letters = []
+        self.last_correct = []
 
         self.replay_mode = False
 

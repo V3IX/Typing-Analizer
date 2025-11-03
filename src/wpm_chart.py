@@ -109,10 +109,6 @@ class WPMChart(tk.Frame):
             # --- Redraw chart ---
             self.redraw_chart()
 
-        # --- Schedule next check ---
-        if self.winfo_exists():
-            self._after_id = self.after(50, self.update_chart)
-
     def redraw_chart(self):
         self.ax.cla()
         self.ax.set_facecolor("#2e2e2e")
