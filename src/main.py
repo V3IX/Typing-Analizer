@@ -51,27 +51,6 @@ logger = logging.getLogger("typing_app")
 logger.info("Logging initialized. Log file: %s", LOG_FILE)
 
 SRC_FOLDER = os.path.abspath("src")
-history_file = open("logs/history.txt", "w", encoding="utf-8")
-
-def trace(frame, event, arg):
-    if event == "line":
-        filename = os.path.abspath(frame.f_code.co_filename)
-        if filename.startswith(SRC_FOLDER):
-            # temporarily disable tracing while writing logs
-            sys.settrace(None)
-            try:
-                lineno = frame.f_lineno
-                func_name = frame.f_code.co_name
-                code_line = linecache.getline(filename, lineno).strip()
-                history_file.write(f"{filename}:{func_name}:{lineno} | {code_line}\n")
-                history_file.flush()
-                print(f"{filename}:{func_name}:{lineno} | {code_line}")
-            finally:
-                # re-enable tracing
-                sys.settrace(trace)
-    return trace
-
-sys.settrace(trace)
 
 root = tk.Tk()
 root.title("Typing Trainer")

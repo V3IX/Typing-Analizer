@@ -1,16 +1,162 @@
-2025-11-03 00:55:39,606 | INFO | Logging initialized. Log file: logs\typing_app.log
-2025-11-03 00:55:40,737 | INFO | Ending test
-2025-11-03 00:55:40,741 | DEBUG | Test state reset: index=0, wrong=0, wrong_streak=0
-2025-11-03 00:55:40,743 | DEBUG | User input and key times cleared
-2025-11-03 00:55:40,745 | INFO | Generating new text for next test
-2025-11-03 00:55:40,763 | INFO | Test ready for user input
-2025-11-03 00:55:46,584 | DEBUG | Key pressed: '', delta=0.0000, index=0
-2025-11-03 00:55:46,594 | DEBUG | Test started at 1762127746.586179
-2025-11-03 00:55:47,091 | INFO | Ending test
-2025-11-03 00:55:47,353 | DEBUG | WPM chart reset
-2025-11-03 00:55:47,357 | DEBUG | Test state reset: index=0, wrong=0, wrong_streak=0
-2025-11-03 00:55:47,361 | DEBUG | User input and key times cleared
-2025-11-03 00:55:47,363 | INFO | Generating new text for next test
-2025-11-03 00:55:47,382 | INFO | Test ready for user input
-2025-11-03 00:55:48,349 | DEBUG | Key pressed: '', delta=0.0000, index=0
-2025-11-03 00:55:48,354 | DEBUG | Test started at 1762127748.351882
+2025-12-25 21:30:05,813 | INFO | Logging initialized. Log file: logs\typing_app.log
+2025-12-25 21:30:07,209 | INFO | Ending test
+2025-12-25 21:30:07,209 | DEBUG | Test state reset: index=0, wrong=0, wrong_streak=0
+2025-12-25 21:30:07,209 | DEBUG | User input and key times cleared
+2025-12-25 21:30:07,209 | INFO | Generating new text for next test
+2025-12-25 21:30:07,210 | INFO | Test ready for user input
+2025-12-25 21:30:10,780 | INFO | Ending test
+2025-12-25 21:30:10,788 | DEBUG | WPM chart reset
+2025-12-25 21:30:10,788 | DEBUG | Test state reset: index=0, wrong=0, wrong_streak=0
+2025-12-25 21:30:10,788 | DEBUG | User input and key times cleared
+2025-12-25 21:30:10,788 | INFO | Generating new text for next test
+2025-12-25 21:30:10,790 | INFO | Test ready for user input
+2025-12-25 21:30:12,072 | DEBUG | Key pressed: 'j', delta=0.0000, index=0
+2025-12-25 21:30:12,073 | DEBUG | Test started at 1766694612.072814
+2025-12-25 21:30:12,250 | DEBUG | Key pressed: 'u', delta=0.1778, index=1
+2025-12-25 21:30:12,360 | DEBUG | Key pressed: 'd', delta=0.1100, index=2
+2025-12-25 21:30:12,591 | DEBUG | Key pressed: 'g', delta=0.2316, index=3
+2025-12-25 21:30:12,663 | DEBUG | Key pressed: 'e', delta=0.0719, index=4
+2025-12-25 21:30:12,805 | DEBUG | Key pressed: ' ', delta=0.1420, index=5
+2025-12-25 21:30:13,101 | DEBUG | Key pressed: 't', delta=0.2954, index=6
+2025-12-25 21:30:13,333 | DEBUG | Key pressed: 'h', delta=0.2324, index=7
+2025-12-25 21:30:13,510 | DEBUG | Key pressed: 'r', delta=0.1775, index=8
+2025-12-25 21:30:13,561 | DEBUG | Key pressed: 'e', delta=0.0501, index=9
+2025-12-25 21:30:13,687 | DEBUG | Key pressed: 'a', delta=0.1268, index=10
+2025-12-25 21:30:13,879 | DEBUG | Key pressed: 'd', delta=0.1912, index=11
+2025-12-25 21:30:14,125 | DEBUG | Key pressed: ' ', delta=0.2465, index=12
+2025-12-25 21:30:14,317 | DEBUG | Key pressed: 's', delta=0.1916, index=13
+2025-12-25 21:30:14,494 | DEBUG | Key pressed: '', delta=0.1769, index=14
+2025-12-25 21:30:14,649 | DEBUG | Key pressed: '', delta=0.1551, index=13
+2025-12-25 21:30:14,825 | DEBUG | Key pressed: 's', delta=0.1767, index=12
+2025-12-25 21:30:14,893 | DEBUG | Key pressed: ' ', delta=0.0680, index=13
+2025-12-25 21:30:15,130 | DEBUG | Key pressed: 'b', delta=0.2369, index=14
+2025-12-25 21:30:15,223 | DEBUG | Key pressed: 'a', delta=0.0922, index=15
+2025-12-25 21:30:15,404 | DEBUG | Key pressed: 's', delta=0.1809, index=16
+2025-12-25 21:30:15,562 | DEBUG | Key pressed: 'e', delta=0.1589, index=17
+2025-12-25 21:30:15,722 | DEBUG | Key pressed: ' ', delta=0.1596, index=18
+2025-12-25 21:30:15,849 | DEBUG | Key pressed: 'f', delta=0.1274, index=19
+2025-12-25 21:30:16,123 | DEBUG | Key pressed: '', delta=0.2733, index=20
+2025-12-25 21:30:16,606 | DEBUG | Key pressed: '', delta=0.4829, index=19
+2025-12-25 21:30:17,129 | DEBUG | Key pressed: 's', delta=0.5230, index=18
+2025-12-25 21:30:17,419 | DEBUG | Key pressed: '', delta=0.2905, index=19
+2025-12-25 21:30:17,519 | DEBUG | Key pressed: 'd', delta=0.1001, index=18
+2025-12-25 21:30:17,603 | DEBUG | Key pressed: ' ', delta=0.0834, index=19
+2025-12-25 21:30:17,835 | DEBUG | Key pressed: 'p', delta=0.2326, index=20
+2025-12-25 21:30:17,924 | DEBUG | Key pressed: 'f', delta=0.0889, index=21
+2025-12-25 21:30:18,487 | DEBUG | Key pressed: '', delta=0.5622, index=22
+2025-12-25 21:30:18,818 | DEBUG | Key pressed: 'd', delta=0.3310, index=21
+2025-12-25 21:30:19,037 | DEBUG | Key pressed: 'g', delta=0.2193, index=22
+2025-12-25 21:30:19,118 | DEBUG | Key pressed: ' ', delta=0.0814, index=23
+2025-12-25 21:30:19,388 | DEBUG | Key pressed: 'e', delta=0.2696, index=24
+2025-12-25 21:30:19,473 | DEBUG | Key pressed: 'm', delta=0.0852, index=25
+2025-12-25 21:30:19,705 | DEBUG | Key pressed: '', delta=0.2324, index=26
+2025-12-25 21:30:19,869 | DEBUG | Key pressed: '', delta=0.1639, index=25
+2025-12-25 21:30:20,021 | DEBUG | Key pressed: '', delta=0.1520, index=24
+2025-12-25 21:30:20,172 | DEBUG | Key pressed: '', delta=0.1503, index=23
+2025-12-25 21:30:20,357 | DEBUG | Key pressed: 'f', delta=0.1857, index=22
+2025-12-25 21:30:20,476 | DEBUG | Key pressed: ' ', delta=0.1191, index=23
+2025-12-25 21:30:21,282 | DEBUG | Key pressed: 'e', delta=0.8058, index=24
+2025-12-25 21:30:21,866 | DEBUG | Key pressed: 'm', delta=0.5837, index=25
+2025-12-25 21:30:22,115 | DEBUG | Key pressed: 'p', delta=0.2494, index=26
+2025-12-25 21:30:22,531 | DEBUG | Key pressed: 'l', delta=0.4154, index=27
+2025-12-25 21:30:22,707 | DEBUG | Key pressed: 'o', delta=0.1766, index=28
+2025-12-25 21:30:22,894 | DEBUG | Key pressed: 'r', delta=0.1871, index=29
+2025-12-25 21:30:22,982 | DEBUG | Key pressed: 'y', delta=0.0875, index=30
+2025-12-25 21:30:23,140 | DEBUG | Key pressed: 'e', delta=0.1585, index=31
+2025-12-25 21:30:23,245 | DEBUG | Key pressed: 'r', delta=0.1049, index=32
+2025-12-25 21:30:23,464 | DEBUG | Key pressed: '', delta=0.2191, index=33
+2025-12-25 21:30:23,623 | DEBUG | Key pressed: '', delta=0.1591, index=32
+2025-12-25 21:30:23,774 | DEBUG | Key pressed: '', delta=0.1505, index=31
+2025-12-25 21:30:23,924 | DEBUG | Key pressed: '', delta=0.1505, index=30
+2025-12-25 21:30:24,052 | DEBUG | Key pressed: '', delta=0.1281, index=29
+2025-12-25 21:30:24,717 | DEBUG | Key pressed: 'o', delta=0.6646, index=28
+2025-12-25 21:30:25,018 | DEBUG | Key pressed: 'y', delta=0.3009, index=29
+2025-12-25 21:30:25,127 | DEBUG | Key pressed: 'e', delta=0.1093, index=30
+2025-12-25 21:30:25,169 | DEBUG | Key pressed: 'r', delta=0.0420, index=31
+2025-12-25 21:30:25,349 | DEBUG | Key pressed: ' ', delta=0.1801, index=32
+2025-12-25 21:30:25,540 | DEBUG | Key pressed: 't', delta=0.1911, index=33
+2025-12-25 21:30:25,628 | DEBUG | Key pressed: 'h', delta=0.0876, index=34
+2025-12-25 21:30:26,165 | DEBUG | Key pressed: 'o', delta=0.5374, index=35
+2025-12-25 21:30:26,274 | DEBUG | Key pressed: 'u', delta=0.1090, index=36
+2025-12-25 21:30:26,399 | DEBUG | Key pressed: 'g', delta=0.1242, index=37
+2025-12-25 21:30:26,493 | DEBUG | Key pressed: 'h', delta=0.0948, index=38
+2025-12-25 21:30:26,594 | DEBUG | Key pressed: 't', delta=0.1004, index=39
+2025-12-25 21:30:26,693 | DEBUG | Key pressed: ' ', delta=0.0996, index=40
+2025-12-25 21:30:26,852 | DEBUG | Key pressed: 'i', delta=0.1591, index=41
+2025-12-25 21:30:27,135 | DEBUG | Key pressed: 'n', delta=0.2828, index=42
+2025-12-25 21:30:27,287 | DEBUG | Key pressed: 'd', delta=0.1513, index=43
+2025-12-25 21:30:27,518 | DEBUG | Key pressed: 'e', delta=0.2311, index=44
+2025-12-25 21:30:27,664 | DEBUG | Key pressed: 'e', delta=0.1468, index=45
+2025-12-25 21:30:27,836 | DEBUG | Key pressed: 'd', delta=0.1718, index=46
+2025-12-25 21:30:27,974 | DEBUG | Key pressed: ' ', delta=0.1373, index=47
+2025-12-25 21:30:28,211 | DEBUG | Key pressed: 'w', delta=0.2375, index=48
+2025-12-25 21:30:28,561 | DEBUG | Key pressed: 'a', delta=0.3503, index=49
+2025-12-25 21:30:28,757 | DEBUG | Key pressed: 'r', delta=0.1960, index=50
+2025-12-25 21:30:28,821 | DEBUG | Key pressed: 'e', delta=0.0636, index=51
+2025-12-25 21:30:29,075 | DEBUG | Key pressed: 'h', delta=0.2544, index=52
+2025-12-25 21:30:29,172 | DEBUG | Key pressed: 'o', delta=0.0963, index=53
+2025-12-25 21:30:29,289 | DEBUG | Key pressed: 'u', delta=0.1179, index=54
+2025-12-25 21:30:29,376 | DEBUG | Key pressed: 's', delta=0.0868, index=55
+2025-12-25 21:30:29,518 | DEBUG | Key pressed: 'e', delta=0.1420, index=56
+2025-12-25 21:30:29,663 | DEBUG | Key pressed: ' ', delta=0.1450, index=57
+2025-12-25 21:30:29,937 | DEBUG | Key pressed: 'd', delta=0.2741, index=58
+2025-12-25 21:30:30,124 | DEBUG | Key pressed: 'r', delta=0.1863, index=59
+2025-12-25 21:30:30,228 | DEBUG | Key pressed: 'i', delta=0.1046, index=60
+2025-12-25 21:30:30,520 | DEBUG | Key pressed: 'v', delta=0.2913, index=61
+2025-12-25 21:30:30,598 | DEBUG | Key pressed: 'i', delta=0.0788, index=62
+2025-12-25 21:30:30,740 | DEBUG | Key pressed: 'n', delta=0.1412, index=63
+2025-12-25 21:30:30,861 | DEBUG | Key pressed: 'g', delta=0.1217, index=64
+2025-12-25 21:30:30,952 | DEBUG | Key pressed: ' ', delta=0.0911, index=65
+2025-12-25 21:30:31,430 | DEBUG | Key pressed: 'a', delta=0.4779, index=66
+2025-12-25 21:30:31,645 | DEBUG | Key pressed: 'd', delta=0.2150, index=67
+2025-12-25 21:30:31,722 | DEBUG | Key pressed: 'a', delta=0.0772, index=68
+2025-12-25 21:30:31,877 | DEBUG | Key pressed: 'm', delta=0.1549, index=69
+2025-12-25 21:30:32,010 | DEBUG | Key pressed: 's', delta=0.1321, index=70
+2025-12-25 21:30:32,025 | INFO | Test finished automatically
+2025-12-25 21:30:32,025 | INFO | Test finished
+2025-12-25 21:30:32,025 | DEBUG | Elapsed time: 19.95 seconds
+2025-12-25 21:30:32,025 | DEBUG | Num chars: 71, Num words: 14.20
+2025-12-25 21:30:32,025 | DEBUG | Base WPM: 42.70, Accuracy: 84.51%
+2025-12-25 21:30:32,026 | DEBUG | Final WPM (monkeytype style): 36.09
+2025-12-25 21:30:32,026 | DEBUG | Errors: 11, Wrong streak: 0
+2025-12-25 21:30:32,026 | DEBUG | User input length: 101, Key times length: 101
+2025-12-25 21:30:38,157 | INFO | Ending test
+2025-12-25 21:30:38,165 | DEBUG | WPM chart reset
+2025-12-25 21:30:38,165 | DEBUG | Test state reset: index=0, wrong=0, wrong_streak=0
+2025-12-25 21:30:38,165 | DEBUG | User input and key times cleared
+2025-12-25 21:30:38,166 | INFO | Generating new text for next test
+2025-12-25 21:30:38,168 | INFO | Test ready for user input
+2025-12-25 21:30:39,950 | DEBUG | Key pressed: 'm', delta=0.0000, index=0
+2025-12-25 21:30:39,951 | DEBUG | Test started at 1766694639.950679
+2025-12-25 21:30:40,122 | DEBUG | Key pressed: 'e', delta=0.1727, index=1
+2025-12-25 21:30:40,464 | DEBUG | Key pressed: 'd', delta=0.3420, index=2
+2025-12-25 21:30:40,510 | DEBUG | Key pressed: 'i', delta=0.0456, index=3
+2025-12-25 21:30:40,915 | DEBUG | Key pressed: 'c', delta=0.4051, index=4
+2025-12-25 21:30:40,992 | DEBUG | Key pressed: 'a', delta=0.0770, index=5
+2025-12-25 21:30:41,069 | DEBUG | Key pressed: 'l', delta=0.0771, index=6
+2025-12-25 21:30:41,233 | DEBUG | Key pressed: ' ', delta=0.1638, index=7
+2025-12-25 21:30:41,380 | DEBUG | Key pressed: 's', delta=0.1471, index=8
+2025-12-25 21:30:41,556 | DEBUG | Key pressed: 'e', delta=0.1761, index=9
+2025-12-25 21:30:41,716 | DEBUG | Key pressed: 'e', delta=0.1600, index=10
+2025-12-25 21:30:41,843 | DEBUG | Key pressed: 'n', delta=0.1268, index=11
+2025-12-25 21:30:41,939 | DEBUG | Key pressed: ' ', delta=0.0962, index=12
+2025-12-25 21:30:42,332 | DEBUG | Key pressed: 'f', delta=0.3929, index=13
+2025-12-25 21:30:42,435 | DEBUG | Key pressed: 'o', delta=0.1031, index=14
+2025-12-25 21:30:42,846 | DEBUG | Key pressed: 'r', delta=0.4111, index=15
+2025-12-25 21:30:43,306 | DEBUG | Key pressed: 'e', delta=0.4592, index=16
+2025-12-25 21:30:43,667 | DEBUG | Key pressed: 'i', delta=0.3611, index=17
+2025-12-25 21:30:43,922 | DEBUG | Key pressed: 'g', delta=0.2557, index=18
+2025-12-25 21:30:44,084 | DEBUG | Key pressed: 'n', delta=0.1613, index=19
+2025-12-25 21:30:44,171 | DEBUG | Key pressed: ' ', delta=0.0872, index=20
+2025-12-25 21:30:44,416 | DEBUG | Key pressed: 'p', delta=0.2453, index=21
+2025-12-25 21:30:44,525 | DEBUG | Key pressed: 'r', delta=0.1090, index=22
+2025-12-25 21:30:44,726 | DEBUG | Key pressed: 'i', delta=0.2005, index=23
+2025-12-25 21:30:44,918 | DEBUG | Key pressed: 'o', delta=0.1919, index=24
+2025-12-25 21:30:45,318 | DEBUG | Key pressed: 'p', delta=0.3999, index=25
+2025-12-25 21:30:45,417 | DEBUG | Key pressed: ' ', delta=0.0996, index=26
+2025-12-25 21:30:45,623 | DEBUG | Key pressed: 'p', delta=0.2055, index=27
+2025-12-25 21:30:45,927 | DEBUG | Key pressed: '', delta=0.3045, index=28
+2025-12-25 21:30:46,070 | DEBUG | Key pressed: '', delta=0.1423, index=27
+2025-12-25 21:30:46,215 | DEBUG | Key pressed: '', delta=0.1455, index=26
+2025-12-25 21:30:46,446 | DEBUG | Key pressed: 'r', delta=0.2314, index=25
+2025-12-25 21:30:46,606 | DEBUG | Key pressed: ' ', delta=0.1601, index=26
